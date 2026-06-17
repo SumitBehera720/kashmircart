@@ -3,21 +3,29 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --background: #F9F6F0;
+  --foreground: #1C1C1C;
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar for Vibrant Feel */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #FCF3E5; /* surface */
+}
+::-webkit-scrollbar-thumb {
+  background: #7F366E; /* primary */
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6e2b5a; /* primary-dark */
 }
 
 @layer utilities {
